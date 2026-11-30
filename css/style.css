@@ -1,4 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+@font-face {
+  font-family: 'Archivo Black';
+  src: url('data:font/woff;base64,REPLACE_FONT_BASE64') format('woff');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
 
 :root {
   --bg: #07050f;
@@ -15,8 +21,8 @@
   --surface-hover: rgba(26, 20, 50, 0.92);
   --border-violet: rgba(116, 87, 255, 0.34);
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --font: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
-  --display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font: 'Archivo Black', -apple-system, BlinkMacSystemFont, sans-serif;
+  --display: 'Archivo Black', -apple-system, BlinkMacSystemFont, sans-serif;
   --max: 1204px;
 }
 
