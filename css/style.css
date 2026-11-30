@@ -1,10 +1,4 @@
-@font-face {
-  font-family: 'Archivo Black';
-  src: url('data:font/woff;base64,REPLACE_FONT_BASE64') format('woff');
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 
 :root {
   --bg: #07050f;
