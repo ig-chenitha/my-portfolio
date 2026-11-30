@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
 
 :root {
   --bg: #07050f;
@@ -15,8 +15,8 @@
   --surface-hover: rgba(26, 20, 50, 0.92);
   --border-violet: rgba(116, 87, 255, 0.34);
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --display: 'Space Grotesk', 'Inter', sans-serif;
+  --font: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
   --max: 1204px;
 }
 
