@@ -65,10 +65,10 @@
       const cy = -radius + Math.min(h * 0.43, 295);
 
       const outerGrad = rCtx.createRadialGradient(cx, cy, radius * 0.94, cx, cy, radius * 1.16);
-      outerGrad.addColorStop(0.0, 'rgba(147, 18, 255, 0)');
-      outerGrad.addColorStop(0.28, 'rgba(160, 32, 255, 0.48)');
-      outerGrad.addColorStop(0.45, 'rgba(218, 152, 255, 0.85)');
-      outerGrad.addColorStop(0.56, 'rgba(147, 18, 255, 0.34)');
+      outerGrad.addColorStop(0.0, 'rgba(116, 87, 255, 0)');
+      outerGrad.addColorStop(0.28, 'rgba(143, 120, 255, 0.48)');
+      outerGrad.addColorStop(0.45, 'rgba(233, 228, 255, 0.85)');
+      outerGrad.addColorStop(0.56, 'rgba(116, 87, 255, 0.34)');
       outerGrad.addColorStop(1.0, 'rgba(0, 0, 0, 0)');
 
       rCtx.fillStyle = outerGrad;
@@ -77,16 +77,16 @@
       rCtx.save();
       rCtx.beginPath();
       rCtx.arc(cx, cy, radius, 0, Math.PI * 2);
-      rCtx.fillStyle = '#030106';
+      rCtx.fillStyle = '#100b21';
       rCtx.fill();
 
       rCtx.lineWidth = 2.2;
       const strokeGrad = rCtx.createLinearGradient(cx - w * 0.45, 0, cx + w * 0.45, 0);
-      strokeGrad.addColorStop(0, 'rgba(147, 18, 255, 0.05)');
-      strokeGrad.addColorStop(0.25, 'rgba(176, 72, 255, 0.65)');
-      strokeGrad.addColorStop(0.5, 'rgba(242, 212, 255, 0.95)');
-      strokeGrad.addColorStop(0.75, 'rgba(176, 72, 255, 0.65)');
-      strokeGrad.addColorStop(1, 'rgba(147, 18, 255, 0.05)');
+      strokeGrad.addColorStop(0, 'rgba(116, 87, 255, 0.05)');
+      strokeGrad.addColorStop(0.25, 'rgba(143, 120, 255, 0.65)');
+      strokeGrad.addColorStop(0.5, 'rgba(233, 228, 255, 0.95)');
+      strokeGrad.addColorStop(0.75, 'rgba(143, 120, 255, 0.65)');
+      strokeGrad.addColorStop(1, 'rgba(116, 87, 255, 0.05)');
       rCtx.strokeStyle = strokeGrad;
       rCtx.stroke();
       rCtx.restore();
