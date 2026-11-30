@@ -114,10 +114,10 @@
       overview: {
         crumb: 'Overview',
         stat1Label: 'Ventures & Active Brands',
-        stat1Val: '04 Ventures',
+        stat1Val: '03 Brands',
         stat1Badge: 'CHAEN · VYNTRO · BLOOM',
         stat2Label: 'Selected Digital & Creative Projects',
-        stat2Val: '04+ Shipped',
+        stat2Val: '04 Projects',
         stat2Badge: 'Web · Apps · Branding',
         chartTitle: 'Creative & Digital Output',
         chartSub: 'Design · Web · Brand Systems',
