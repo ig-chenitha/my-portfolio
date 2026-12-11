@@ -3,33 +3,7 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Small, upright lime pointer that follows the mouse on every page.
-  let customCursor = document.querySelector('.figma-cursor');
-  const supportsCustomCursor = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-
-  if (supportsCustomCursor) {
-    if (!customCursor) {
-      customCursor = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-      customCursor.classList.add('figma-cursor');
-      customCursor.setAttribute('viewBox', '0 0 24 32');
-      customCursor.setAttribute('aria-hidden', 'true');
-      customCursor.innerHTML = '<path d="M2 1.5V27L8.5 20.5L13.5 30.5L18 28.5L13 18.5H23L2 1.5Z" fill="#BCFF00" stroke="#09090b" stroke-width="1.6" stroke-linejoin="round"/>';
-      document.body.appendChild(customCursor);
-    }
-
-    customCursor.setAttribute('width', '18');
-    customCursor.setAttribute('height', '24');
-
-    document.addEventListener('mousemove', (event) => {
-      customCursor.style.left = `${event.clientX}px`;
-      customCursor.style.top = `${event.clientY}px`;
-      customCursor.style.opacity = '1';
-    });
-
-    document.addEventListener('mouseleave', () => {
-      customCursor.style.opacity = '0';
-    });
-  }
+  // No custom cursor: use the browser's default pointer.
   // 1. Mobile Navigation Toggle
   const mobileToggle = document.getElementById('mobileToggle');
   const navLinks = document.getElementById('navLinks');
