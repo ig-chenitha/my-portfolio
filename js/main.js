@@ -3,6 +3,23 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  // Custom lime cursor follows the real mouse position.
+  const customCursor = document.querySelector('.figma-cursor');
+  if (customCursor && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.addEventListener('mousemove', (event) => {
+      customCursor.style.left = `${event.clientX - 8}px`;
+      customCursor.style.top = `${event.clientY - 6}px`;
+      customCursor.style.opacity = '1';
+    });
+
+    document.addEventListener('mouseleave', () => {
+      customCursor.style.opacity = '0';
+    });
+
+    document.addEventListener('mouseenter', () => {
+      customCursor.style.opacity = '1';
+    });
+  }
   // 1. Mobile Navigation Toggle
   const mobileToggle = document.getElementById('mobileToggle');
   const navLinks = document.getElementById('navLinks');
