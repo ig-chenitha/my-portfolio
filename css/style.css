@@ -23,14 +23,14 @@
   box-sizing: border-box;
 }
 
-/* Keep the native browser cursor visible throughout every page. */
+/* Keep the normal browser cursor visible across the whole website. */
 html,
 body,
 body * {
-  cursor: auto;
+  cursor: auto !important;
 }
 
-/* Preserve the hand cursor on interactive controls and links. */
+/* Show the normal hand cursor only on interactive elements. */
 a,
 button,
 [role="button"],
@@ -38,15 +38,18 @@ input[type="submit"],
 input[type="button"],
 select,
 summary,
-label[for] {
-  cursor: pointer;
+label[for],
+.gallery-item,
+.star-rating,
+.fingerprint-o {
+  cursor: pointer !important;
 }
 
-/* Preserve text-selection cursors in editable fields. */
+/* Keep the text-selection cursor in editable fields. */
 input:not([type="button"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
 textarea,
 [contenteditable="true"] {
-  cursor: text;
+  cursor: text !important;
 }
 
 html {
