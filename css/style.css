@@ -261,35 +261,7 @@ body {
 .handle.bc { bottom: -5px; left: 50%; transform: translateX(-50%); }
 .handle.br { bottom: -5px; right: -5px; }
 
-/* Small lime custom cursor, matching a standard pointer size. */
-.figma-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 18px;
-  height: 24px;
-  z-index: 99999;
-  pointer-events: none;
-  opacity: 0;
-  filter: drop-shadow(0 2px 5px rgba(188, 255, 0, 0.4));
-  transition: opacity 100ms ease;
-  will-change: left, top;
-}
-
-/* Use the custom pointer consistently across every page on desktop. */
-@media (hover: hover) and (pointer: fine) {
-  body,
-  body * {
-    cursor: none !important;
-  }
-}
-
-/* Keep the device's normal touch behavior on phones and tablets. */
-@media (hover: none), (pointer: coarse) {
-  .figma-cursor {
-    display: none;
-  }
-}
+/* Use the browser's normal cursor on all devices. */
 
 .hero-kicker {
   text-align: left;
