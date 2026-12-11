@@ -23,6 +23,32 @@
   box-sizing: border-box;
 }
 
+/* Keep the native browser cursor visible throughout every page. */
+html,
+body,
+body * {
+  cursor: auto;
+}
+
+/* Preserve the hand cursor on interactive controls and links. */
+a,
+button,
+[role="button"],
+input[type="submit"],
+input[type="button"],
+select,
+summary,
+label[for] {
+  cursor: pointer;
+}
+
+/* Preserve text-selection cursors in editable fields. */
+input:not([type="button"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
+textarea,
+[contenteditable="true"] {
+  cursor: text;
+}
+
 html {
   scroll-behavior: smooth;
   background-color: var(--bg-primary);
