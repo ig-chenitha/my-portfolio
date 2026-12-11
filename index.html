@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHEN — Graphic & Web Designer Portfolio (2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="nav-dots"><span></span><span></span></div>
+      <a href="index.html" class="brand-logo">CHEN <span>VYNTRO</span></a>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="projects.html" class="">Projects</a></li>
+      <li><a href="pricing.html" class="">Pricing</a></li>
+      <li><a href="gallery.html" class="">Gallery</a></li>
+      <li><a href="feedback.html" class="">Feedback</a></li>
+      <li><a href="contact.html" class="">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="contact.html" class="nav-cta">Start Project ↗</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero-section container">
+    <div class="top-light-bar"></div>
+
+    <div class="figma-bounding-box">
+      <!-- 8 Lime Selection Handles -->
+      <span class="handle tl"></span>
+      <span class="handle tc"></span>
+      <span class="handle tr"></span>
+      <span class="handle ml"></span>
+      <span class="handle mr"></span>
+      <span class="handle bl"></span>
+      <span class="handle bc"></span>
+      <span class="handle br"></span>
+
+      <div class="hero-kicker">Graphic <span>&amp; Web designer</span></div>
+
+      <div class="hero-title-wrap">
+        <h1 class="hero-title">
+          Portf<span class="fingerprint-o" title="Click to explore projects" onclick="location.href='projects.html'">
+            <!-- Fingerprint SVG inside the glowing 'o' -->
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round">
+              <path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/>
+              <path d="M14 13.12c0 2.38 0 6.38-1 8.88"/>
+              <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/>
+              <path d="M2 12a10 10 0 0 1 18-6"/>
+              <path d="M2 16h.01"/>
+              <path d="M21.8 16c.2-2 .131-5.354 0-6"/>
+              <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/>
+              <path d="M8.65 22c.21-.66.45-1.32.57-2"/>
+              <path d="M9 6.8a6 6 0 0 1 9 5.2v2"/>
+            </svg>
+          </span>lio
+        </h1>
+      </div>
+
+      <div class="hero-reflection"></div>
+
+      <div class="hero-badges-row">
+        <a href="#about" class="pill-circle-icon" aria-label="Scroll down">↙</a>
+        <span class="pill-year-badge">2026</span>
+      </div>
+
+      <!-- Lime Figma Cursor Pointer -->
+      <svg class="figma-cursor" width="44" height="44" viewBox="0 0 36 36" fill="none">
+        <path d="M7 5L29 15.5L18.5 19L15 29.5L7 5Z" fill="#BCFF00" stroke="#09090b" stroke-width="1.5"/>
+      </svg>
+    </div>
+
+    <a href="#about" class="hero-scroll-prompt">
+      <span class="arrow-mini">↘</span>
+      <span>Click the cover &amp; scroll down</span>
+      <span class="arrow-mini">↙</span>
+    </a>
+  </header>
+
+  <!-- DIVIDER: design ---------------- 2026 -->
+  <div class="container">
+    <div class="meta-divider">
+      <span>design</span>
+      <span class="line"></span>
+      <span>2026</span>
+    </div>
+  </div>
+
+  <!-- ABOUT, SERVICES & SOFTWARES BENTO SECTION (EXACT LAYOUT) -->
+  <section id="about" class="container">
+    <div class="brand-signature">Chenitha <span style="color:var(--accent-lime); font-weight:500; font-size:1rem;">/ VYNTRO CREATIVES</span></div>
+
+    <div class="main-bento-grid">
+      <!-- Left Column: About Me Card + Numbered Services Card -->
+      <div class="left-stack">
+        <div class="glass-card">
+          <span class="card-badge-title">ABOUT ME</span>
+          <p class="about-text">
+            Hello! My name is <strong>Chenitha Kodithuwakku (CHEN)</strong> — Founder &amp; Creative Director of <strong>VYNTRO CREATIVES</strong>. Over the past 3+ years, I have delivered 120+ high-impact graphic design, brand identity, and modern web development projects across apparel, entertainment, and digital startups.
+          </p>
+          <p class="about-text">
+            Struggling with <strong>low visual engagement, weak brand recall, or outdated websites?</strong> Let’s fix that. I combine sharp editorial typography, dark-luxury UI systems, and conversion-focused visual storytelling tailored to your brand.
+          </p>
+          <ul class="about-checklist">
+            <li><span class="icon-dot">✦</span> Complete Brand Identity &amp; Logo Systems (VYNTRO &amp; CHEN Clothings)</li>
+            <li><span class="icon-dot">◈</span> High-Converting Event Posters, Social Media Kits &amp; Merch Graphics</li>
+            <li><span class="icon-dot">⌘</span> Responsive Dark-Minimalist Websites (HTML, CSS, JS, React &amp; UI/UX)</li>
+            <li><span class="icon-dot">⚡</span> Source Files Delivered Cleanly in Figma, PSD, AI &amp; Production Code</li>
+          </ul>
+        </div>
+
+        <div class="glass-card" id="services-overview">
+          <span class="card-badge-title">SERVICE CATEGORIES</span>
+          <div class="services-numbered-grid">
+            <div class="service-num-item">
+              <span class="service-big-num">1</span>
+              <span class="service-lime-pill">Brand Identity</span>
+            </div>
+            <div class="service-num-item">
+              <span class="service-big-num">2</span>
+              <span class="service-lime-pill">Web UI/UX &amp; Dev</span>
+            </div>
+            <div class="service-num-item">
+              <span class="service-big-num">3</span>
+              <span class="service-lime-pill">Event &amp; Poster Art</span>
+            </div>
+            <div class="service-num-item">
+              <span class="service-big-num">4</span>
+              <span class="service-lime-pill">Apparel &amp; Merch</span>
+            </div>
+            <div class="service-num-item">
+              <span class="service-big-num">5</span>
+              <span class="service-lime-pill">Source fig / psd</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Designer Portrait Frame + Floating Softwares Stack -->
+      <div class="portrait-stage" id="softwares">
+        <div class="softwares-cluster">
+          <div class="softwares-label">SOFTWARES</div>
+          <div class="software-icons-stack">
+            <div class="sw-badge sw-figma" title="Figma UI/UX">Fg</div>
+            <div class="sw-badge sw-ps" title="Adobe Photoshop">Ps</div>
+            <div class="sw-badge sw-ai" title="Adobe Illustrator">Ai</div>
+            <div class="sw-badge sw-lr" title="Adobe Lightroom">Lr</div>
+            <div class="sw-badge sw-code" title="HTML / CSS / JS">&lt;/&gt;</div>
+          </div>
+          <svg class="curved-lime-arrow" width="44" height="44" viewBox="0 0 48 48" fill="none">
+            <path d="M36 8C38 22 28 34 12 36M12 36L19 30M12 36L19 41" stroke="#BCFF00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+
+        <div class="portrait-selection-box">
+          <span class="handle tl"></span>
+          <span class="handle tc"></span>
+          <span class="handle tr"></span>
+          <span class="handle ml"></span>
+          <span class="handle mr"></span>
+          <span class="handle bl"></span>
+          <span class="handle bc"></span>
+          <span class="handle br"></span>
+
+          <div class="portrait-visual">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Creative Director Portrait" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="container">
+    <div class="meta-divider">
+      <span>services</span>
+      <span class="line"></span>
+      <span>capabilities</span>
+    </div>
+  </div>
+
+  <!-- DETAILED SERVICES SECTION -->
+  <section id="services" class="container">
+    <div class="section-header">
+      <div>
+        <span class="card-badge-title">WHAT I DELIVER</span>
+        <h2 class="section-title">Core Creative <span>Services</span></h2>
+      </div>
+      <p class="section-sub">Tailored visual systems and custom web builds engineered to make your brand unforgettable.</p>
+    </div>
+
+    <div class="services-detail-grid">
+      <div class="service-detail-card">
+        <div class="service-detail-top">
+          <span class="service-detail-num">01</span>
+          <span style="color:var(--text-dim); font-size:0.8rem;">BRANDING</span>
+        </div>
+        <h3>Logo &amp; Visual Identity</h3>
+        <p>Custom monograms, typography hierarchies, color palettes, and complete brand guidelines built for fashion labels and modern startups.</p>
+      </div>
+
+      <div class="service-detail-card">
+        <div class="service-detail-top">
+          <span class="service-detail-num">02</span>
+          <span style="color:var(--text-dim); font-size:0.8rem;">WEB DESIGN</span>
+        </div>
+        <h3>Portfolio &amp; Business Websites</h3>
+        <p>Dark-mode luxury interfaces, interactive landing pages, and responsive front-end websites coded cleanly in HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="service-detail-card">
+        <div class="service-detail-top">
+          <span class="service-detail-num">03</span>
+          <span style="color:var(--text-dim); font-size:0.8rem;">GRAPHICS</span>
+        </div>
+        <h3>Event Flyers &amp; Social Media Kits</h3>
+        <p>High-energy concert posters, DJ night key visuals, Instagram carousels, and ad creatives designed for maximum click-through rate.</p>
+      </div>
+
+      <div class="service-detail-card">
+        <div class="service-detail-top">
+          <span class="service-detail-num">04</span>
+          <span style="color:var(--text-dim); font-size:0.8rem;">APPAREL</span>
+        </div>
+        <h3>Streetwear &amp; Packaging Design</h3>
+        <p>Print-ready apparel graphics, woven label layouts, shipping manifests, and unboxing collateral inspired by CHEN Clothings.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <div class="container">
+    <div class="meta-divider">
+      <span>workflow</span>
+      <span class="line"></span>
+      <span>processing</span>
+    </div>
+  </div>
+
+  <!-- PROCESSING / WORKFLOW SECTION -->
+  <section id="processing" class="container">
+    <div class="section-header">
+      <div>
+        <span class="card-badge-title">HOW WE WORK</span>
+        <h2 class="section-title">Design &amp; Build <span>Processing</span></h2>
+      </div>
+      <a href="projects.html" class="btn-outline">View All Projects ↗</a>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-step">
+        <span class="process-tag">STEP 01</span>
+        <h4>Discovery &amp; Creative Brief</h4>
+        <p>We define your brand goals, target audience, visual references, and technical deliverables before touching the canvas.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-tag">STEP 02</span>
+        <h4>Wireframe &amp; Visual Concept</h4>
+        <p>Structuring layout grids in Figma and crafting initial typography, moodboards, and graphic compositions for review.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-tag">STEP 03</span>
+        <h4>High-Craft Execution</h4>
+        <p>Refining pixel-level details in Photoshop/Illustrator or writing clean, responsive HTML/CSS/JS animations.</p>
+      </div>
+      <div class="process-step">
+        <span class="process-tag">STEP 04</span>
+        <h4>Final Handoff &amp; Source Files</h4>
+        <p>Delivery of organized FIG, PSD, AI, print-ready exports, or deployment-ready website code with post-launch support.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">CHEN <span>2026</span></a>
+          <p style="color:#9A9AA2; font-size:0.88rem; max-width:300px; margin-bottom:16px;">
+            Graphic Designer, Web Designer &amp; Creative Director crafting high-converting visuals, brand identities, and dark-luxury web experiences.
+          </p>
+          <span class="pill-year-badge" style="font-size:0.78rem;">Kandy, Sri Lanka • Available Worldwide</span>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#about">About Me</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#processing">Workflow Process</a></li>
+            <li><a href="feedback.html">Client Feedback</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ventures &amp; Socials</h4>
+          <ul>
+            <li><a href="contact.html">VYNTRO CREATIVES</a></li>
+            <li><a href="contact.html">CHEN Clothings</a></li>
+            <li><a href="contact.html">ENIGMA ENTERTAINMENT LK</a></li>
+            <li><a href="contact.html">hello@vyntrocreatives.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>design ————————————————————— 2026</span>
+        <span>© 2026 Chenitha Kodithuwakku (CHEN). All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

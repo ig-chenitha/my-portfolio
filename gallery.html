@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — CHEN Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="nav-dots"><span></span><span></span></div>
+      <a href="index.html" class="brand-logo">CHEN <span>VYNTRO</span></a>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="">Home</a></li>
+      <li><a href="projects.html" class="">Projects</a></li>
+      <li><a href="pricing.html" class="">Pricing</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="feedback.html" class="">Feedback</a></li>
+      <li><a href="contact.html" class="">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="contact.html" class="nav-cta">Start Project ↗</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <section class="page-hero container">
+    <span class="card-badge-title">VISUAL ARCHIVE</span>
+    <h1 class="section-title">Design <span>Gallery</span></h1>
+    <p class="section-sub">Click any artwork, poster, UI shot, or brand mockup below to inspect it in full-screen high contrast.</p>
+
+    <div class="gallery-masonry" style="margin-top:32px;">
+      <div class="gallery-item" data-title="ENIGMA ENTERTAINMENT — Night Event Key Visual">
+        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=80" alt="Concert Poster Visual" />
+        <div class="gallery-caption">
+          <strong>ENIGMA Key Visual</strong>
+          <span style="color:var(--accent-lime);">Poster Art</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-title="CHEN Clothings — Minimalist Apparel Lookbook">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=80" alt="Apparel Lookbook" />
+        <div class="gallery-caption">
+          <strong>CHEN Apparel Drop</strong>
+          <span style="color:var(--accent-lime);">Fashion</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-title="Dark UI Architecture — Portfolio Design System">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80" alt="Dark UI Code" />
+        <div class="gallery-caption">
+          <strong>Dark UI System</strong>
+          <span style="color:var(--accent-lime);">Web UI</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-title="Graveyard Groove — Typography & Monogram Study">
+        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=80" alt="Brand Typography" />
+        <div class="gallery-caption">
+          <strong>GG Monogram Grid</strong>
+          <span style="color:var(--accent-lime);">Branding</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-title="Abstract 3D Gloss & Lighting Study">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=700&q=80" alt="3D Render" />
+        <div class="gallery-caption">
+          <strong>3D Lighting Study</strong>
+          <span style="color:var(--accent-lime);">3D Art</span>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-title="Editorial Monochrome Portrait Series">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Monochrome Portrait" />
+        <div class="gallery-caption">
+          <strong>Monochrome Contrast</strong>
+          <span style="color:var(--accent-lime);">Retouching</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose">✕ Close</button>
+      <img id="lightboxImg" src="" alt="Preview" />
+      <p id="lightboxTitle" style="margin-top:14px; font-weight:700; color:#fff;"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">CHEN <span>2026</span></a>
+          <p style="color:#9A9AA2; font-size:0.88rem; max-width:300px; margin-bottom:16px;">
+            Graphic Designer, Web Designer &amp; Creative Director crafting high-converting visuals, brand identities, and dark-luxury web experiences.
+          </p>
+          <span class="pill-year-badge" style="font-size:0.78rem;">Kandy, Sri Lanka • Available Worldwide</span>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#about">About Me</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#processing">Workflow Process</a></li>
+            <li><a href="feedback.html">Client Feedback</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ventures &amp; Socials</h4>
+          <ul>
+            <li><a href="contact.html">VYNTRO CREATIVES</a></li>
+            <li><a href="contact.html">CHEN Clothings</a></li>
+            <li><a href="contact.html">ENIGMA ENTERTAINMENT LK</a></li>
+            <li><a href="contact.html">hello@vyntrocreatives.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>design ————————————————————— 2026</span>
+        <span>© 2026 Chenitha Kodithuwakku (CHEN). All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

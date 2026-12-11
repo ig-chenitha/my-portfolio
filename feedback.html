@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback — CHEN Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="nav-dots"><span></span><span></span></div>
+      <a href="index.html" class="brand-logo">CHEN <span>VYNTRO</span></a>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="">Home</a></li>
+      <li><a href="projects.html" class="">Projects</a></li>
+      <li><a href="pricing.html" class="">Pricing</a></li>
+      <li><a href="gallery.html" class="">Gallery</a></li>
+      <li><a href="feedback.html" class="active">Feedback</a></li>
+      <li><a href="contact.html" class="">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="contact.html" class="nav-cta">Start Project ↗</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <section class="page-hero container">
+    <span class="card-badge-title">CLIENT TESTIMONIALS</span>
+    <h1 class="section-title">Client <span>Feedback</span></h1>
+    <p class="section-sub">Read verified reviews from founders, event organizers, and collaborators—or leave your own project review below.</p>
+
+    <div class="two-col-split" style="margin-top:34px;">
+      <!-- Existing Testimonials -->
+      <div id="reviewsList">
+        <div class="glass-card" style="margin-bottom:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <div>
+              <strong style="color:#fff; font-size:1rem;">Kasun Perera</strong>
+              <span style="color:#9A9AA2; font-size:0.82rem; display:block;">Event Organizer • Event &amp; Poster Art</span>
+            </div>
+            <span style="color:#BCFF00; font-size:1.05rem; letter-spacing:2px;">★★★★★</span>
+          </div>
+          <p style="color:#D4D4D8; font-size:0.9rem;">"Chenitha delivered our entire concert visual identity ahead of schedule. Ticket engagement jumped immediately after launching the new posters."</p>
+        </div>
+
+        <div class="glass-card" style="margin-bottom:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <div>
+              <strong style="color:#fff; font-size:1rem;">Nethmi Silva</strong>
+              <span style="color:#9A9AA2; font-size:0.82rem; display:block;">Boutique Founder • Web UI/UX &amp; Dev</span>
+            </div>
+            <span style="color:#BCFF00; font-size:1.05rem; letter-spacing:2px;">★★★★★</span>
+          </div>
+          <p style="color:#D4D4D8; font-size:0.9rem;">"Super clean dark aesthetic and smooth animations. Every source file and responsive layout worked flawlessly across mobile and desktop."</p>
+        </div>
+
+        <div class="glass-card" style="margin-bottom:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <div>
+              <strong style="color:#fff; font-size:1rem;">Dilan Jayawardena</strong>
+              <span style="color:#9A9AA2; font-size:0.82rem; display:block;">Music Producer • Brand Identity</span>
+            </div>
+            <span style="color:#BCFF00; font-size:1.05rem; letter-spacing:2px;">★★★★★</span>
+          </div>
+          <p style="color:#D4D4D8; font-size:0.9rem;">"VYNTRO CREATIVES nailed our monogram and visual direction on the very first concept round. Highly recommended!"</p>
+        </div>
+      </div>
+
+      <!-- Submit Feedback Form -->
+      <div class="glass-card" style="height:fit-content;">
+        <span class="card-badge-title">LEAVE A REVIEW</span>
+        <h3 style="margin-bottom:18px;">Share Your Experience</h3>
+        <form id="feedbackForm">
+          <div class="form-group">
+            <label for="fbName">Your Name *</label>
+            <input type="text" id="fbName" class="form-control" placeholder="e.g. Kavindu Fernando" required />
+          </div>
+          <div class="form-group">
+            <label for="fbRole">Company / Role</label>
+            <input type="text" id="fbRole" class="form-control" placeholder="e.g. Founder at StudioX" />
+          </div>
+          <div class="form-group">
+            <label for="fbService">Service Provided</label>
+            <select id="fbService" class="form-control">
+              <option value="Brand Identity">Brand Identity</option>
+              <option value="Web UI/UX & Dev">Web UI/UX &amp; Dev</option>
+              <option value="Event & Poster Art">Event &amp; Poster Art</option>
+              <option value="Apparel & Merch">Apparel &amp; Merch</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Rating</label>
+            <div class="star-rating" id="starRating">
+              <span data-val="1" class="active">★</span>
+              <span data-val="2" class="active">★</span>
+              <span data-val="3" class="active">★</span>
+              <span data-val="4" class="active">★</span>
+              <span data-val="5" class="active">★</span>
+            </div>
+            <input type="hidden" id="ratingValue" value="5" />
+          </div>
+          <div class="form-group">
+            <label for="fbMessage">Your Feedback *</label>
+            <textarea id="fbMessage" rows="4" class="form-control" placeholder="Write your review..." required></textarea>
+          </div>
+          <button type="submit" class="btn-lime" style="width:100%;">Publish Feedback ↗</button>
+          <p id="fbStatus" style="display:none; color:var(--accent-lime); font-size:0.86rem; margin-top:12px;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">CHEN <span>2026</span></a>
+          <p style="color:#9A9AA2; font-size:0.88rem; max-width:300px; margin-bottom:16px;">
+            Graphic Designer, Web Designer &amp; Creative Director crafting high-converting visuals, brand identities, and dark-luxury web experiences.
+          </p>
+          <span class="pill-year-badge" style="font-size:0.78rem;">Kandy, Sri Lanka • Available Worldwide</span>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#about">About Me</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#processing">Workflow Process</a></li>
+            <li><a href="feedback.html">Client Feedback</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ventures &amp; Socials</h4>
+          <ul>
+            <li><a href="contact.html">VYNTRO CREATIVES</a></li>
+            <li><a href="contact.html">CHEN Clothings</a></li>
+            <li><a href="contact.html">ENIGMA ENTERTAINMENT LK</a></li>
+            <li><a href="contact.html">hello@vyntrocreatives.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>design ————————————————————— 2026</span>
+        <span>© 2026 Chenitha Kodithuwakku (CHEN). All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
