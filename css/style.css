@@ -142,7 +142,7 @@ body {
   color: var(--accent-lime);
   font-size: 0.72rem;
   font-family: var(--font-mono);
-  border: 1px solid rgba(188, 255, 0, 0.4);
+  border: 1px solid rgba(116, 87, 255, 0.4);
   padding: 2px 7px;
   border-radius: 999px;
   font-weight: 600;
@@ -621,21 +621,21 @@ body {
 }
 
 .sw-ps {
-  background: #001E36;
-  color: #31A8FF;
-  border-color: rgba(49, 168, 255, 0.45);
+  background: #1a1432;
+  color: #8f78ff;
+  border-color: rgba(143, 120, 255, 0.45);
 }
 
 .sw-ai {
-  background: #330000;
-  color: #FF9A00;
-  border-color: rgba(255, 154, 0, 0.45);
+  background: #1a1432;
+  color: #e9e4ff;
+  border-color: rgba(233, 228, 255, 0.45);
 }
 
 .sw-lr {
-  background: #001E36;
-  color: #31A8FF;
-  border-color: rgba(49, 168, 255, 0.45);
+  background: #1a1432;
+  color: #8f78ff;
+  border-color: rgba(143, 120, 255, 0.45);
 }
 
 .sw-code {
@@ -891,7 +891,7 @@ body {
   left: 14px;
   background: rgba(9, 9, 11, 0.82);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(188, 255, 0, 0.4);
+  border: 1px solid rgba(116, 87, 255, 0.4);
   color: var(--accent-lime);
   font-size: 0.72rem;
   font-weight: 700;
