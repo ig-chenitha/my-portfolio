@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CHEN / VYNTRO CREATIVES — INTERACTIVE FUNCTIONALITY
+   CHEN / BLOOM — INTERACTIVE FUNCTIONALITY
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
