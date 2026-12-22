@@ -154,3 +154,19 @@ function escapeHtml(str) {
     "'": '&#39;'
   }[m]));
 }
+
+// Fade sections in as they scroll into view
+document.addEventListener('DOMContentLoaded', () => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    e.target.classList.add('in');
+    // hand hover transitions back to the card once it has appeared
+    setTimeout(() => e.target.classList.remove('reveal', 'in'), 800);
+  }), { threshold: 0.1 });
+  document.querySelectorAll('.project-card,.pricing-card,.gallery-item,.glass-card,.cta').forEach((el) => {
+    el.classList.add('reveal');
+    io.observe(el);
+  });
+});
