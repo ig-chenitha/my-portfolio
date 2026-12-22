@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const status = document.getElementById('fbStatus');
       if (status) {
-        status.textContent = 'Thank you! Your feedback has been published live.';
+        status.textContent = 'Thank you! This preview is visible only to you and is not saved.';
         status.style.display = 'block';
       }
     });
@@ -132,7 +132,10 @@ document.addEventListener('DOMContentLoaded', () => {
       if (status) {
         status.style.display = 'block';
       }
-      contactForm.reset();
+      const v = (id) => document.getElementById(id).value.trim();
+      const subject = `Project inquiry: ${v('cCategory')}`;
+      const body = `${v('cDetails')}\n\n${v('cName')}\n${v('cEmail')}`;
+      window.location.href = `mailto:hello@vyntrocreatives.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 });
