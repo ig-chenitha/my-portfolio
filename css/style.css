@@ -7,9 +7,9 @@
   --bg-secondary: #100b21;
   --card-bg: rgba(20, 20, 24, 0.78);
   --card-border: rgba(255, 255, 255, 0.12);
-  --card-border-hover: rgba(116, 87, 255, 0.45);
-  --accent-lime: #7457ff;
-  --accent-lime-dim: rgba(116, 87, 255, 0.16);
+  --card-border-hover: rgba(157, 255, 79, 0.45);
+  --accent-lime: #9dff4f;
+  --accent-lime-dim: rgba(157, 255, 79, 0.16);
   --text-main: #FFFFFF;
   --text-muted: #9A9AA2;
   --text-dim: #5A5A63;
@@ -63,7 +63,7 @@ body {
   background-color: var(--bg-primary);
   background-image: 
     radial-gradient(ellipse 45% 28% at 50% 0%, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.03) 45%, transparent 75%),
-    radial-gradient(circle at 85% 35%, rgba(116, 87, 255, 0.08) 0%, transparent 45%);
+    radial-gradient(circle at 85% 35%, rgba(157, 255, 79, 0.08) 0%, transparent 45%);
   min-height: 100vh;
   overflow-x: hidden;
   line-height: 1.6;
@@ -142,7 +142,7 @@ body {
   color: var(--accent-lime);
   font-size: 0.72rem;
   font-family: var(--font-mono);
-  border: 1px solid rgba(116, 87, 255, 0.4);
+  border: 1px solid rgba(157, 255, 79, 0.4);
   padding: 2px 7px;
   border-radius: 999px;
   font-weight: 600;
@@ -279,7 +279,7 @@ body {
   width: 10px;
   height: 10px;
   background: var(--accent-lime);
-  box-shadow: 0 0 10px rgba(116, 87, 255, 0.6);
+  box-shadow: 0 0 10px rgba(157, 255, 79, 0.6);
 }
 .handle.tl { top: -5px; left: -5px; }
 .handle.tc { top: -5px; left: 50%; transform: translateX(-50%); }
@@ -341,7 +341,7 @@ body {
   box-shadow: 
     0 0 28px rgba(255, 255, 255, 0.85),
     0 0 65px rgba(255, 255, 255, 0.45),
-    0 0 110px rgba(116, 87, 255, 0.25);
+    0 0 110px rgba(157, 255, 79, 0.25);
   cursor: pointer;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
 }
@@ -350,7 +350,7 @@ body {
   transform: scale(1.08);
   box-shadow: 
     0 0 36px #FFFFFF,
-    0 0 80px rgba(116, 87, 255, 0.65);
+    0 0 80px rgba(157, 255, 79, 0.65);
 }
 
 .fingerprint-o svg {
@@ -464,7 +464,7 @@ body {
 }
 
 .glass-card:hover {
-  border-color: rgba(116, 87, 255, 0.35);
+  border-color: rgba(157, 255, 79, 0.35);
 }
 
 .card-badge-title {
@@ -548,7 +548,7 @@ body {
   padding: 5px 13px;
   border-radius: 999px;
   white-space: nowrap;
-  box-shadow: 0 4px 16px rgba(116, 87, 255, 0.25);
+  box-shadow: 0 4px 16px rgba(157, 255, 79, 0.25);
   transition: transform 0.2s ease;
 }
 
@@ -622,8 +622,8 @@ body {
 
 .sw-ps {
   background: #1a1432;
-  color: #8f78ff;
-  border-color: rgba(143, 120, 255, 0.45);
+  color: #9dff4f;
+  border-color: rgba(157,255,79, 0.45);
 }
 
 .sw-ai {
@@ -634,14 +634,14 @@ body {
 
 .sw-lr {
   background: #1a1432;
-  color: #8f78ff;
-  border-color: rgba(143, 120, 255, 0.45);
+  color: #9dff4f;
+  border-color: rgba(157,255,79, 0.45);
 }
 
 .sw-code {
   background: #17102f;
   color: var(--accent-lime);
-  border-color: rgba(116, 87, 255, 0.45);
+  border-color: rgba(157, 255, 79, 0.45);
 }
 
 .curved-lime-arrow {
@@ -655,7 +655,7 @@ body {
   width: 100%;
   max-width: 360px;
   height: 410px;
-  border: 1.5px solid rgba(116, 87, 255, 0.45);
+  border: 1.5px solid rgba(157, 255, 79, 0.45);
   background: linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(9,9,11,0.95) 100%);
   display: flex;
   align-items: flex-end;
@@ -891,7 +891,7 @@ body {
   left: 14px;
   background: rgba(9, 9, 11, 0.82);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(116, 87, 255, 0.4);
+  border: 1px solid rgba(157, 255, 79, 0.4);
   color: var(--accent-lime);
   font-size: 0.72rem;
   font-weight: 700;
@@ -966,7 +966,7 @@ body {
 
 .pricing-card.featured {
   border: 1.5px solid var(--accent-lime);
-  box-shadow: 0 0 45px rgba(116, 87, 255, 0.12);
+  box-shadow: 0 0 45px rgba(157, 255, 79, 0.12);
 }
 
 .popular-pill {
@@ -1037,7 +1037,7 @@ body {
 
 .btn-lime:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(116, 87, 255, 0.35);
+  box-shadow: 0 8px 24px rgba(157, 255, 79, 0.35);
 }
 
 .btn-outline {
@@ -1303,7 +1303,7 @@ body {
    BLOOM-INSPIRED PANEL LAYOUT — preserve existing content and grid structure
    ========================================================================== */
 body {
-  background-color: #7457ff;
+  background-color: #9dff4f;
   background-image:
     radial-gradient(ellipse 55% 22% at 50% 0%, rgba(255,255,255,.13), transparent 72%),
     radial-gradient(circle at 90% 38%, rgba(26,12,75,.22), transparent 42%);
@@ -1322,8 +1322,8 @@ body > .page-hero.container {
   border: 1px solid rgba(255,255,255,.14);
   border-radius: 30px;
   background:
-    radial-gradient(58% 48% at 100% 0%, rgba(116,87,255,.18), transparent 72%),
-    radial-gradient(42% 38% at 0% 100%, rgba(116,87,255,.09), transparent 72%),
+    radial-gradient(58% 48% at 100% 0%, rgba(157,255,79,.18), transparent 72%),
+    radial-gradient(42% 38% at 0% 100%, rgba(157,255,79,.09), transparent 72%),
     #07050f;
   box-shadow: 0 18px 55px rgba(10,5,35,.18), inset 0 1px 0 rgba(255,255,255,.035);
 }
@@ -1336,7 +1336,7 @@ body > .page-hero.container {
   padding: 135px 28px 40px;
   border: 1px solid rgba(255,255,255,.13);
   border-radius: 30px;
-  background: radial-gradient(55% 45% at 50% 0%, rgba(116,87,255,.13), transparent 75%), #07050f;
+  background: radial-gradient(55% 45% at 50% 0%, rgba(157,255,79,.13), transparent 75%), #07050f;
 }
 
 /* Bloom-style footer panel and outer violet spacing. */
@@ -1345,7 +1345,7 @@ body > .page-hero.container {
   border: 1px solid rgba(255,255,255,.14);
   border-radius: 30px;
   background:
-    radial-gradient(55% 55% at 100% 0%, rgba(116,87,255,.16), transparent 72%),
+    radial-gradient(55% 55% at 100% 0%, rgba(157,255,79,.16), transparent 72%),
     #07050f;
 }
 
@@ -1429,7 +1429,7 @@ body > .page-hero.container {
 .nav-cta {
   padding: 11px 20px;
   border: 0;
-  background: #7457ff;
+  background: #9dff4f;
   color: #fff;
   font-size: .76rem;
   font-weight: 700;
@@ -1512,7 +1512,7 @@ body > .page-hero.container {
   padding: 4px 20px 4px 26px;
   border: 0;
   border-radius: 999px;
-  background: linear-gradient(110deg, #7457ff 0%, #4326c9 55%, #7457ff 100%);
+  background: linear-gradient(110deg, #9dff4f 0%, #4326c9 55%, #9dff4f 100%);
   box-shadow: 0 8px 32px rgba(65, 38, 180, .18);
   isolation: isolate;
 }
@@ -1540,9 +1540,9 @@ body > .page-hero.container {
   gap: 7px;
 }
 .brand-logo span {
-  color: #8f78ff;
-  border-color: rgba(116,87,255,.52);
-  background: rgba(116,87,255,.07);
+  color: #9dff4f;
+  border-color: rgba(157,255,79,.52);
+  background: rgba(157,255,79,.07);
   padding: 3px 8px;
 }
 .nav-links {
@@ -1567,13 +1567,13 @@ body > .page-hero.container {
   font-weight: 600;
 }
 .nav-cta {
-  border: 1px solid rgba(143,120,255,.5);
-  background: rgba(116,87,255,.13);
+  border: 1px solid rgba(157,255,79,.5);
+  background: rgba(157,255,79,.13);
   color: #fff;
 }
 .nav-cta:hover {
-  border-color: #7457ff;
-  background: #7457ff;
+  border-color: #9dff4f;
+  background: #9dff4f;
   color: #fff;
 }
 .mobile-toggle {
@@ -1626,7 +1626,7 @@ body > .page-hero.container {
 }
 
 /* ===== Professional refresh (delete this block to undo the styling) ===== */
-:root{--accent-lime:#8b74ff;--accent-lime-dim:rgba(139,116,255,.12);--card-bg:#141418;--card-border:#26262d;--text-muted:#a8a8b3;--text-dim:#7a7a85}
+:root{--accent-lime:#9dff4f;--accent-lime-dim:rgba(157,255,79,.12);--card-bg:#141418;--card-border:#26262d;--text-muted:#a8a8b3;--text-dim:#7a7a85}
 html,body{background:#0b0b0e!important;background-image:none!important}
 body>header,body>section,body>section.container,body>header.container,.site-footer{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;margin-top:0!important;margin-bottom:0!important}
 body>header::before,body>header::after,body>section::before,body>section::after{display:none!important}
@@ -1651,6 +1651,7 @@ body>header::before,body>header::after,body>section::before,body>section::after{
 .software-icons-stack{flex-direction:row}
 .sw-badge{box-shadow:none}
 .service-big-num{display:none}
-.service-lime-pill{background:var(--accent-lime-dim);color:#d9d2ff;box-shadow:none;font-weight:600}
+.service-lime-pill{background:var(--accent-lime-dim);color:#e4ffd1;box-shadow:none;font-weight:600}
 .hero-section{padding-left:72px!important;padding-right:72px!important}
 @media(max-width:700px){.hero-section{padding:120px 24px 64px!important}.software-icons-stack{flex-wrap:wrap}}
+.brand-logo span,.navbar .nav-cta{color:#9dff4f!important;border-color:rgba(157,255,79,.4)!important}

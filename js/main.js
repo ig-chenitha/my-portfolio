@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <strong style="color:#fff; font-size:1rem;">${escapeHtml(name)}</strong>
             <span style="color:#9A9AA2; font-size:0.82rem; display:block;">${escapeHtml(role)} • ${escapeHtml(service)}</span>
           </div>
-          <span style="color:#7457ff; font-size:1.05rem; letter-spacing:2px;">${starsStr}</span>
+          <span style="color:#9dff4f; font-size:1.05rem; letter-spacing:2px;">${starsStr}</span>
         </div>
         <p style="color:#D4D4D8; font-size:0.9rem;">"${escapeHtml(message)}"</p>
       `;
