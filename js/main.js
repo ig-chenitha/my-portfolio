@@ -55,6 +55,11 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
+    galleryItems.forEach((item) => item.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); item.click(); }
+    }));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.classList.remove('open'); });
+
     lightboxClose.addEventListener('click', () => {
       lightbox.classList.remove('open');
     });
@@ -135,7 +140,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const v = (id) => document.getElementById(id).value.trim();
       const subject = `Project inquiry: ${v('cCategory')}`;
       const body = `${v('cDetails')}\n\n${v('cName')}\n${v('cEmail')}`;
-      window.location.href = `mailto:hello@vyntrocreatives.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:bloom.creativesss@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 });

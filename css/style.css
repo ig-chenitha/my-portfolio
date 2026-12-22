@@ -1655,3 +1655,7 @@ body>header::before,body>header::after,body>section::before,body>section::after{
 .hero-section{padding-left:72px!important;padding-right:72px!important}
 @media(max-width:700px){.hero-section{padding:120px 24px 64px!important}.software-icons-stack{flex-wrap:wrap}}
 .brand-logo span,.navbar .nav-cta{color:#9dff4f!important;border-color:rgba(157,255,79,.4)!important}
+
+.project-thumb.poster{height:auto;aspect-ratio:4/5}
+.thumb-text{font-size:2rem;color:var(--accent-lime);letter-spacing:-.02em;text-align:center;padding:16px}
+.lightbox-content img{width:auto}
