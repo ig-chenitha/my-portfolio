@@ -27,6 +27,18 @@ details{border:1px solid var(--line);border-radius:28px;margin-top:10px}details[
 .cta{background:var(--lime);color:var(--ink);border-radius:24px;padding:clamp(24px,5vw,52px)}.cta p{margin:0 0 20px;font-size:1.15rem;user-select:all;overflow-wrap:anywhere}.cta .btn{background:var(--ink);color:#fff}
 footer{padding-block:28px;color:var(--mute);font-size:.8rem}
 @media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.copy{padding-bottom:0}.portrait{height:300px}.sheet{border-radius:0 0 32px 32px}.num{font-size:1.3rem}}
+/* motion */
+html{scroll-behavior:smooth}
+.words{overflow:hidden;white-space:nowrap}.track{display:flex;width:max-content;animation:run 22s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.step b{color:var(--lime);font-family:var(--h)}.step h3{margin:14px 0 6px;font-size:1.05rem}.step p{color:var(--mute);font-size:.85rem}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.steps{grid-template-columns:1fr}}
+.copy>*{animation:up .8s cubic-bezier(.2,.7,.2,1) both}.copy>:nth-child(2){animation-delay:.1s}.copy>:nth-child(3){animation-delay:.2s}.copy>:nth-child(n+4){animation-delay:.3s}
+.portrait{animation:rise 1s cubic-bezier(.2,.7,.2,1) .15s both}.burst{animation:up .8s both,spin 14s linear infinite}
+@keyframes up{from{opacity:0;translate:0 28px}}@keyframes rise{from{translate:0 100%}}@keyframes spin{to{rotate:360deg}}
+.btn,.step,.ph,nav a{transition:transform .3s,border-color .3s,color .3s,box-shadow .3s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0003}nav a:hover{color:var(--lime)}
+.step:hover{transform:translateY(-6px);border-color:var(--lime)}figure:hover .ph{transform:scale(1.03)}
+.reveal{opacity:0;translate:0 36px}.reveal.in{opacity:1;translate:0 0;transition:opacity .7s,translate .7s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.track{flex-wrap:wrap;width:auto;white-space:normal;justify-content:center}.track span+span{display:none}}
 </style>
 </head>
 <body>
@@ -36,14 +48,22 @@ footer{padding-block:28px;color:var(--mute);font-size:.8rem}
 <section id="about"><h2>About <mark>me</mark></h2><p>I am the founder and creative director of VYNTRO Creatives. Over the past 3+ years I have worked on graphic design, brand identity and web projects across apparel, entertainment and startups, and I hand over clean source files.</p></section>
 <section id="work"><h2>Turning ideas into <mark>work</mark></h2><div class="grid"><figure><div class="ph p0" aria-hidden="true">VYNTRO</div><figcaption><b>VYNTRO Creatives</b><span>Agency website</span></figcaption></figure><figure><div class="ph p1" aria-hidden="true">CHEN</div><figcaption><b>CHEN Clothings</b><span>E-commerce UI</span></figcaption></figure><figure><div class="ph p2" aria-hidden="true">ENIGMA</div><figcaption><b>ENIGMA</b><span>Concert flyers</span></figcaption></figure><figure><div class="ph p3" aria-hidden="true">GG</div><figcaption><b>Graveyard Groove</b><span>Brand identity</span></figcaption></figure></div></section>
 <section id="services"><div class="panel"><h2>My <mark>services</mark></h2><details name="s" open><summary><b>01</b>Brand identity<span>→</span></summary><p>Logos, monograms, colour, type and guidelines.</p></details><details name="s"><summary><b>02</b>Web design<span>→</span></summary><p>Portfolio and business websites in HTML, CSS and JavaScript.</p></details><details name="s"><summary><b>03</b>Posters &amp; social<span>→</span></summary><p>Event flyers, key visuals and social media kits.</p></details><details name="s"><summary><b>04</b>Apparel &amp; merch<span>→</span></summary><p>Print-ready garment graphics, labels and packaging.</p></details></div></section>
-<section id="processing"><h2>How I <mark>work</mark></h2><p>1. Brief &nbsp;→&nbsp; 2. Concept &nbsp;→&nbsp; 3. Build &nbsp;→&nbsp; 4. Handoff with source files</p></section>
-<div class="words">Design<i>✦</i>Build<i>✦</i>Launch</div>
+<section id="processing"><h2>How I <mark>work</mark></h2><div class="steps"><div class="step"><b>01</b><h3>Brief</h3><p>We agree on your goals, audience and deadline.</p></div><div class="step"><b>02</b><h3>Concept</h3><p>I sketch the layout, type and colour direction.</p></div><div class="step"><b>03</b><h3>Build</h3><p>I design or code the final work and refine it with you.</p></div><div class="step"><b>04</b><h3>Handoff</h3><p>You get the finished files and the sources.</p></div></div></section>
+<div class="words"><div class="track"><span>Design<i>✦</i>Build<i>✦</i>Launch<i>✦</i>Branding<i>✦</i>Posters<i>✦</i>Web<i>✦</i></span><span aria-hidden="true">Design<i>✦</i>Build<i>✦</i>Launch<i>✦</i>Branding<i>✦</i>Posters<i>✦</i>Web<i>✦</i></span></div></div>
 <div class="cta" id="contact"><h2>Get in touch today</h2><p id="m"><a href="mailto:hello@vyntrocreatives.com">hello@vyntrocreatives.com</a></p><button class="btn" id="c">Copy email</button></div>
 <footer>© 2026 Chenitha Kodithuwakku · VYNTRO Creatives · Kandy, Sri Lanka</footer></div>
 <script>
 const b=document.getElementById('c'),m=document.getElementById('m');
 b.onclick=()=>{const sel=()=>{getSelection().selectAllChildren(m);b.textContent='Email selected'};
 navigator.clipboard?navigator.clipboard.writeText(m.textContent.trim()).then(()=>b.textContent='Copied',sel):sel()};
+</script>
+<script>
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add('in');
+    e.target.querySelectorAll('.num').forEach(n=>{const t=parseInt(n.textContent,10),node=n.firstChild,start=performance.now();
+      const tick=now=>{const p=Math.min((now-start)/1200,1);node.textContent=Math.round(t*p);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})}),{threshold:.15});
+  document.querySelectorAll('.stats,section h2,section>p,figure,.panel,.step,.cta').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+}
 </script>
 </body>
 </html>
